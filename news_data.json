@@ -1,5 +1,194 @@
 [
   {
+    "countryCode": "US",
+    "flagUrl": "https://flagcdn.com/w40/us.png",
+    "source": "The New York Times",
+    "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
+    "summary": "Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government. However, he may request more time from the president.",
+    "timeAgo": "En Guncel (API)",
+    "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html"
+  },
+  {
+    "countryCode": "US",
+    "flagUrl": "https://flagcdn.com/w40/us.png",
+    "source": "The New York Times",
+    "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
+    "summary": "Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.",
+    "timeAgo": "En Guncel (API)",
+    "link": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html"
+  },
+  {
+    "countryCode": "US",
+    "flagUrl": "https://flagcdn.com/w40/us.png",
+    "source": "Wall Street Journal",
+    "title": "Canada Is Becoming a Fentanyl Exporter, and a Target for Trump",
+    "summary": "The drug is increasingly manufactured in and trafficked from the U.S.’s northern neighbor, though the numbers remain small compared with Mexico.",
+    "timeAgo": "En Guncel (API)",
+    "link": "https://www.wsj.com/articles/canada-fentanyl-increase-organized-crime-00886863"
+  },
+  {
+    "countryCode": "DE",
+    "flagUrl": "https://flagcdn.com/w40/de.png",
+    "source": "Süddeutsche Zeitung",
+    "title": "Bundespolitik: Steinmeier wirbt in Israel vehement für Zweistaatenlösung",
+    "summary": "Bei seinem Abschiedsbesuch als Bundespräsident ruft Steinmeier Israel dazu auf, Freunden und ihren Ratschlägen mehr Vertrauen entgegenzubringen. Gleichzeitig beklagt er den wachsenden Antisemitismus i...",
+    "timeAgo": "En Guncel (API)",
+    "link": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-bundespraesident-steinmeier-li.3587609"
+  },
+  {
+    "countryCode": "DE",
+    "flagUrl": "https://flagcdn.com/w40/de.png",
+    "source": "Süddeutsche Zeitung",
+    "title": "Israel: Eisenkot will Israel mit Minderheitsregierung führen",
+    "summary": "Der Vorsitzende der Mitte-Partei Jaschar teilte Staatspräsident Herzog nach eigenen Angaben kurz vor Ablauf einer Frist mit, er habe erfolgreich eine Koalition geschmiedet.",
+    "timeAgo": "En Guncel (API)",
+    "link": "https://www.sueddeutsche.de/politik/eisenkot-netanjahu-israel-premier-li.3591766"
+  },
+  {
+    "countryCode": "DE",
+    "flagUrl": "https://flagcdn.com/w40/de.png",
+    "source": "Süddeutsche Zeitung",
+    "title": "Krieg in Gaza: „Die Amerikaner haben die Geduld verloren“",
+    "summary": "Beobachter sehen den Druck aus Washington auf Netanjahu größer werden: Israel hat zugestimmt eine internationale Stabilisierungstruppe nach Gaza zu entsenden, um die Hamas zu entwaffnen. Doch gleichze...",
+    "timeAgo": "En Guncel (API)",
+    "link": "https://www.sueddeutsche.de/projekte/artikel/politik/israel-gaza-hamas-friedenstruppe-usa-e386716/"
+  },
+  {
+    "countryCode": "DE",
+    "flagUrl": "https://flagcdn.com/w40/de.png",
+    "source": "FAZ",
+    "title": "Liveblog Ukrainekrieg: Ukrainischer Armeechef: Eigene Verluste um 25 Prozent reduziert",
+    "summary": "Institute for the Study of War: Frontlinie im November kaum verschoben +++ CIA-Chef Ratcliffe: Putin wohl erst im Frühjahr offen für Diplomatie +++  Kreml-Unterhändler Dmitrijew trifft AfD-Abgeordnete...",
+    "timeAgo": "En Guncel (API)",
+    "link": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-ukrainischer-armeechef-konnten-verluste-um-25-prozent-reduzieren-faz-110683325.html"
+  },
+  {
+    "countryCode": "DE",
+    "flagUrl": "https://flagcdn.com/w40/de.png",
+    "source": "FAZ",
+    "title": "USA unter Trump: Hegseth dringt auf 1,5 Billionen Dollar für US-Militär",
+    "summary": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ",
+    "timeAgo": "En Guncel (API)",
+    "link": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-hegseth-dringt-auf-1-5-billionen-dollar-fuer-us-militaer-faz-19444916.html"
+  },
+  {
+    "countryCode": "DE",
+    "flagUrl": "https://flagcdn.com/w40/de.png",
+    "source": "FAZ",
+    "title": "Liveblog Nahost: Eisenkot will Israel mit Minderheitsregierung führen",
+    "summary": "Israels langjähriger Regierungschef Netanjahu steht vor der Ablösung +++ Israelische Armee meldet Tötung des Hamas-Militärchefs im Gazastreifen +++ Steinmeier wirbt in Israel für Zweistaatenlösung +++...",
+    "timeAgo": "En Guncel (API)",
+    "link": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-eisenkot-will-israel-mit-minderheitsregierung-fuehren-faz-200583539.html"
+  },
+  {
+    "countryCode": "DE",
+    "flagUrl": "https://flagcdn.com/w40/de.png",
+    "source": "FAZ",
+    "title": "Friedensnobelpreis: Ein Streit in Norwegen gibt Trump Auftrieb",
+    "summary": "Der Vorsitzende des Nobelkomitees wird von Norwegens Regierungspartei zum Aufhören gezwungen und kritisiert ein „politisches Spiel“. Donald Trump schlachtet das nur zu gern aus.",
+    "timeAgo": "En Guncel (API)",
+    "link": "https://www.faz.net/aktuell/politik/ausland/nobelkomitee-ein-streit-in-norwegen-gibt-trumps-angriffen-auftrieb-201748749.html"
+  },
+  {
+    "countryCode": "DE",
+    "flagUrl": "https://flagcdn.com/w40/de.png",
+    "source": "FAZ",
+    "title": "Koalition in Israel: Eisenkots Lager zieht mit Netanjahus gleich",
+    "summary": "Sechs Abgeordnete wechseln in das Lager von Gadi Eisenkot. Ein wichtiger Erfolg kurz vor Fristende, doch die Verhandlungen mit den Ultraorthodoxen stocken.",
+    "timeAgo": "En Guncel (API)",
+    "link": "https://www.faz.net/aktuell/politik/ausland/eisenkots-fraktion-zieht-mit-netanjahus-likud-gleich-accg-201749448.html"
+  },
+  {
+    "countryCode": "UK",
+    "flagUrl": "https://flagcdn.com/w40/gb.png",
+    "source": "The Guardian",
+    "title": "Australia lags behind Asian trading partners in electrification, report finds",
+    "summary": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposedSign up for climate and environment editor Adam Morton’s free Clear ...",
+    "timeAgo": "En Guncel (API)",
+    "link": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification"
+  },
+  {
+    "countryCode": "UK",
+    "flagUrl": "https://flagcdn.com/w40/gb.png",
+    "source": "The Guardian",
+    "title": "Toxic emissions: Australia’s pollution monitoring system ‘no longer fit for purpose’",
+    "summary": "Exclusive: Benzene is a known carcinogen associated with leukaemia and other blood cancers, for which the World Health Organization states ‘no safe level of exposure can be recommended’Get our breakin...",
+    "timeAgo": "En Guncel (API)",
+    "link": "https://www.theguardian.com/environment/2026/dec/07/toxic-emissions-australias-pollution-monitoring-system-no-longer-fit-for-purpose"
+  },
+  {
+    "countryCode": "UK",
+    "flagUrl": "https://flagcdn.com/w40/gb.png",
+    "source": "The Guardian",
+    "title": "Velankanni faces a $10,000 bill to stay in Australia while studying. Are Labor’s visa changes an overcorrection?",
+    "summary": "Migration Institute chief says ‘increasingly harsh’ policies could go too far and deter too many migrants Get our breaking news email, free app or daily news podcastInternational students are warning ...",
+    "timeAgo": "En Guncel (API)",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/07/velankanni-faces-a-10000-bill-to-stay-in-australia-while-studying-are-labors-visa-changes-an-overcorrection-ntwnfb"
+  },
+  {
+    "countryCode": "ES",
+    "flagUrl": "https://flagcdn.com/w40/es.png",
+    "source": "El País",
+    "title": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
+    "summary": "El exjefe del Estado Mayor comunica al presidente, horas antes de concluir el plazo, que ha logrado formar un Ejecutivo en minoría “de emergencia”. Cuenta con el apoyo de los partidos árabes para la i...",
+    "timeAgo": "En Guncel (API)",
+    "link": "https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html"
+  },
+  {
+    "countryCode": "ES",
+    "flagUrl": "https://flagcdn.com/w40/es.png",
+    "source": "El País",
+    "title": "El caso de Nvidia abre grietas entre los republicanos y Trump",
+    "summary": "El presidente de EE UU mantiene su apoyo a Jensen Huang, pero lo matiza ante el riesgo de verse arrastrado por las críticas a su aliado tecnológico y consejero delegado del gigante de los semiconducto...",
+    "timeAgo": "En Guncel (API)",
+    "link": "https://elpais.com/us/2026-12-05/el-caso-de-nvidia-abre-grietas-entre-los-republicanos-y-trump.html"
+  },
+  {
+    "countryCode": "ES",
+    "flagUrl": "https://flagcdn.com/w40/es.png",
+    "source": "El Mundo",
+    "title": "Los hutíes golpean de nuevo el centro de Riad mientras Irán afirma que \"la situación puede salirse de control en cualquier momento\"",
+    "summary": "Un dron alcanza la Torre Al-Faisalah, el primer rascacielos que se construyó en Arabia Saudí&nbsp;Leer",
+    "timeAgo": "En Guncel (API)",
+    "link": "https://www.elmundo.es/internacional/2026/12/06/6b158509fc6c83d82d8b457d.html"
+  },
+  {
+    "countryCode": "ES",
+    "flagUrl": "https://flagcdn.com/w40/es.png",
+    "source": "El Mundo",
+    "title": "Baluchistán, la guerra olvidada que amenaza uno de los mayores yacimientos de oro y cobre del mundo",
+    "summary": "Un ataque terrorista contra una mina de capital canadiense en Pakistán deja ocho muertos y pone el foco internacional en una insurgencia separatista alimentada por la explotación de los recursos natur...",
+    "timeAgo": "En Guncel (API)",
+    "link": "https://www.elmundo.es/internacional/2026/12/06/6b15565521efa0042e8b4582.html"
+  },
+  {
+    "countryCode": "ES",
+    "flagUrl": "https://flagcdn.com/w40/es.png",
+    "source": "El Mundo",
+    "title": "Israel anuncia la muerte del jefe militar de Hamas en un bombardeo en Gaza",
+    "summary": "El Ejército israelí asegura haber matado a  Nafaz Sabih en un ataque nocturno. Se trata del quinto dirigente militar de Hamas abatido desde los ataques 7 de octubre de 2023&nbsp;Leer",
+    "timeAgo": "En Guncel (API)",
+    "link": "https://www.elmundo.es/internacional/2026/12/06/6b150339fdddffb03a8b456d.html"
+  },
+  {
+    "countryCode": "CN",
+    "flagUrl": "https://flagcdn.com/w40/cn.png",
+    "source": "South China Morning Post",
+    "title": "12 injured after minibus and car collide in Hong Kong’s San Tin",
+    "summary": "At least 12 people were injured on Sunday afternoon when a minibus collided with a private car at a roundabout in Hong Kong’s San Tin before veering into roadside bushes.\nVideo footage circulating onl...",
+    "timeAgo": "En Guncel (API)",
+    "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377031/12-injured-after-minibus-and-car-collide-hong-kongs-san-tin"
+  },
+  {
+    "countryCode": "JP",
+    "flagUrl": "https://flagcdn.com/w40/jp.png",
+    "source": "The Japan Times",
+    "title": "Israel’s Eisenkot faces deadline in bid to end Netanyahu era",
+    "summary": "If he fails to form a government on Sunday, Eisenkot can request a 14-day extension from President Isaac Herzog.",
+    "timeAgo": "En Guncel (API)",
+    "link": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/israel-eisenkot-deadline-netanyahu-era/"
+  },
+  {
     "countryCode": "DE",
     "flagUrl": "https://flagcdn.com/w40/de.png",
     "source": "FAZ",
@@ -709,194 +898,5 @@
     "summary": "Der US-Präsident geht im Spionage-Skandal zunehmend auf Distanz zu dem Konzernchef. Auslöser ist ein Bericht des Repräsentantenhauses.  Führende Senatoren drohen zudem US-Handelsminister Howard Lutnic...",
     "timeAgo": "En Guncel (API)",
     "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-huang-nvidia-li.3588754"
-  },
-  {
-    "countryCode": "DE",
-    "flagUrl": "https://flagcdn.com/w40/de.png",
-    "source": "Süddeutsche Zeitung",
-    "title": "Krieg in der Ukraine: Deutschland liefert Ukraine weitere Flugabwehrraketen",
-    "summary": "Das Verteidigungsministerium kündigt weitere Unterstützung für die ukrainische Luftverteidigung an – einen Tag, nachdem eine russische Drohne nahe der deutschen Botschaft in Kiew eingeschlagen war.",
-    "timeAgo": "En Guncel (API)",
-    "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-drohnen-flugabwehr-iris-li.3585810"
-  },
-  {
-    "countryCode": "DE",
-    "flagUrl": "https://flagcdn.com/w40/de.png",
-    "source": "Süddeutsche Zeitung",
-    "title": "Podcast „Auf den Punkt“: Und ständig ist Alarm: Kiew rückt ins Zentrum von Putins Krieg",
-    "summary": "Die Bilder des Angriffs nahe der deutschen Botschaft in Kiew gehen um die Welt. Doch für die Menschen, die in der Stadt leben, ist es längst Alltag.",
-    "timeAgo": "En Guncel (API)",
-    "link": "https://www.sueddeutsche.de/politik/podcast-nachrichten-auf-den-punkt-ukraine-krieg-russland-li.3590276"
-  },
-  {
-    "countryCode": "DE",
-    "flagUrl": "https://flagcdn.com/w40/de.png",
-    "source": "Süddeutsche Zeitung",
-    "title": "Sexueller Missbrauch: Erzbistum Köln muss wohl erneut hohes Schmerzensgeld zahlen",
-    "summary": "Sarah F. wurde vom Leiter ihrer Messdienergruppe sexuell missbraucht, als sie sechs Jahre alt war. Das Landgericht Köln ist der Ansicht, dass ihr eine Entschädigung von bis zu 550 000 Euro zusteht.",
-    "timeAgo": "En Guncel (API)",
-    "link": "https://www.sueddeutsche.de/politik/erzbistum-koeln-missbrauch-erneut-hohes-schmerzensgeld-li.3590474"
-  },
-  {
-    "countryCode": "DE",
-    "flagUrl": "https://flagcdn.com/w40/de.png",
-    "source": "FAZ",
-    "title": "Liveblog Ukrainekrieg: Estlands Außenminister: Machen bei Angriff Russlands „die Ostsee dicht“",
-    "summary": "Tsahkna spricht von Reaktion mit „allen verfügbaren Mitteln“ +++ Russischer Botschafter wirft Deutschland Eskalationskurs vor  +++ Pistorius wendet sich auf Russisch an Putin +++ alle Neuigkeiten im L...",
-    "timeAgo": "En Guncel (API)",
-    "link": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-estlands-aussenminister-machen-bei-angriff-russlands-die-ostsee-dicht-faz-110683325.html"
-  },
-  {
-    "countryCode": "DE",
-    "flagUrl": "https://flagcdn.com/w40/de.png",
-    "source": "FAZ",
-    "title": "USA unter Trump: Trumps ICE nimmt Putins Washingtoner TV-Gesicht fest",
-    "summary": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ",
-    "timeAgo": "En Guncel (API)",
-    "link": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trumps-ice-nimmt-putins-washingtoner-tv-gesicht-fest-faz-19444916.html"
-  },
-  {
-    "countryCode": "DE",
-    "flagUrl": "https://flagcdn.com/w40/de.png",
-    "source": "FAZ",
-    "title": "Liveblog Nahost: Regierungsbildung in Israel steht offenbar unmittelbar bevor",
-    "summary": "Oppositionsführer Eisenkot und Parteichefs seines Oppositionsblocks einigen sich +++ Gaza-Friedenstruppe bereitet sich auf Einsatz vor +++ Trump genehmigt US-Militärhilfen an Syrien +++ alle Entwicklu...",
-    "timeAgo": "En Guncel (API)",
-    "link": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-regierungsbildung-in-israel-steht-offenbar-unmittelbar-bevor-faz-200583539.html"
-  },
-  {
-    "countryCode": "DE",
-    "flagUrl": "https://flagcdn.com/w40/de.png",
-    "source": "FAZ",
-    "title": "Außenminister Barrot: Hart gegen Moskau",
-    "summary": "Der französische Außenminister organisiert eine internationale Konferenz, um gegen russische Ölexporte vorzugehen. Er will Deutschland von der Notwendigkeit robuster Maßnahmen überzeugen.",
-    "timeAgo": "En Guncel (API)",
-    "link": "https://www.faz.net/aktuell/politik/ausland/aussenminister-barrot-will-hart-gegen-russlands-schattenflotte-vorgehen-accg-201739970.html"
-  },
-  {
-    "countryCode": "DE",
-    "flagUrl": "https://flagcdn.com/w40/de.png",
-    "source": "FAZ",
-    "title": "Russische Angriffe: Die NATO darf nicht zum Papiertiger werden",
-    "summary": "Wer nicht in einem Krieg mit Russland landen will, muss Putin davon abschrecken, seinen Eskalationskurs fortzusetzen.",
-    "timeAgo": "En Guncel (API)",
-    "link": "https://www.faz.net/aktuell/politik/ausland/nato-darf-kein-papiertiger-werden-wie-europa-putin-abschrecken-kann-201738044.html"
-  },
-  {
-    "countryCode": "DE",
-    "flagUrl": "https://flagcdn.com/w40/de.png",
-    "source": "FAZ",
-    "title": "Angebliches Telefonat: Russlands Propaganda kennt gerade nur noch ein Thema",
-    "summary": "Russische Kriegsblogger verbreiten das vermeintliche Transkript eines Gesprächs zwischen Burnham und Macron. Alles deutet auf eine gezielte Kampagne hin.",
-    "timeAgo": "En Guncel (API)",
-    "link": "https://www.faz.net/aktuell/politik/ukraine/gefaelschtes-transkript-russlands-desinformationskampagne-laeuft-auf-hochtouren-201741781.html"
-  },
-  {
-    "countryCode": "UK",
-    "flagUrl": "https://flagcdn.com/w40/gb.png",
-    "source": "The Guardian",
-    "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
-    "summary": "Hottest temperature recorded by early evening Friday was at Morawa, north of Perth, at 44.9CFive ways to beat the heatwave as temperatures hit 40CGet our breaking news email, free app or daily news po...",
-    "timeAgo": "En Guncel (API)",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger"
-  },
-  {
-    "countryCode": "UK",
-    "flagUrl": "https://flagcdn.com/w40/gb.png",
-    "source": "The Guardian",
-    "title": "Russia summons UK and French ambassadors over dubious ‘transcript’ of supposed plot to extend Ukraine war",
-    "summary": "The Kremlin’s embrace of the bizarre ‘conversation’ seems to bolster its strategy of portraying France and the UK as hostile powersRussia’s foreign ministry has summoned the British and French ambassa...",
-    "timeAgo": "En Guncel (API)",
-    "link": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine"
-  },
-  {
-    "countryCode": "UK",
-    "flagUrl": "https://flagcdn.com/w40/gb.png",
-    "source": "The Guardian",
-    "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
-    "summary": "Five killed and 19 hospitalised in Thursday’s strikes on mall in Obolon district and elsewhere in Ukraine’s capitalRussia has bombed Kyiv for the third day in a row, striking a shopping centre in the ...",
-    "timeAgo": "En Guncel (API)",
-    "link": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine"
-  },
-  {
-    "countryCode": "ES",
-    "flagUrl": "https://flagcdn.com/w40/es.png",
-    "source": "El País",
-    "title": "Los rusos afrontan un periplo de vuelos caros y kilométricos ante el cierre de fronteras terrestres",
-    "summary": "La ciudad turca de Estambul es ahora la gran escala para viajar desde Rusia a Europa y América. Volar puede tomar uno o dos días y depende de que no haya ataques de drones ucranios que obliguen a canc...",
-    "timeAgo": "En Guncel (API)",
-    "link": "https://elpais.com/internacional/2026-12-04/los-rusos-afrontan-un-periplo-de-vuelos-caros-y-kilometricos-ante-el-cierre-de-fronteras-terrestres.html"
-  },
-  {
-    "countryCode": "ES",
-    "flagUrl": "https://flagcdn.com/w40/es.png",
-    "source": "El País",
-    "title": "Rusia acusa sin pruebas a Europa de planear una “guerra nuclear” y de querer tomar Kaliningrado",
-    "summary": "La propaganda rusa publica de forma sincronizada una supuesta charla entre Macron y Burnham",
-    "timeAgo": "En Guncel (API)",
-    "link": "https://elpais.com/internacional/2026-12-03/rusia-acusa-sin-pruebas-a-europa-de-planear-una-guerra-nuclear-y-de-querer-tomar-kaliningrado.html"
-  },
-  {
-    "countryCode": "ES",
-    "flagUrl": "https://flagcdn.com/w40/es.png",
-    "source": "El País",
-    "title": "México y Estados Unidos ultiman un acuerdo comercial provisional previo a la cumbre del G20",
-    "summary": "De acuerdo con fuentes allegadas a las negociaciones, se prevé que el convenio sea firmado por Trump y Sheinbaum en Mar-a-Lago en las próximas semanas",
-    "timeAgo": "En Guncel (API)",
-    "link": "https://elpais.com/mexico/economia/2026-12-02/mexico-y-estados-unidos-ultiman-un-acuerdo-comercial-provisional-previo-a-la-cumbre-del-g20.html"
-  },
-  {
-    "countryCode": "ES",
-    "flagUrl": "https://flagcdn.com/w40/es.png",
-    "source": "El Mundo",
-    "title": "Así fue la rebelión interna contra Bennett en plena formación de Gobierno en Israel",
-    "summary": "El ex primer ministro puso muchas trabas a las gestiones de Eisenkot y provocó el motín de sus diputados&nbsp;Leer",
-    "timeAgo": "En Guncel (API)",
-    "link": "https://www.elmundo.es/internacional/2026/12/04/6b11b73fe85ece165b8b45d4.html"
-  },
-  {
-    "countryCode": "ES",
-    "flagUrl": "https://flagcdn.com/w40/es.png",
-    "source": "El Mundo",
-    "title": "Un misil hutí deja cuatro heridos en Riad mientras la guerra de Yemen se enquista",
-    "summary": "La ONU denuncia que la situación humanitaria en Yemen se encuentra \"al borde del colapso\"&nbsp;Leer",
-    "timeAgo": "En Guncel (API)",
-    "link": "https://www.elmundo.es/internacional/2026/12/03/6b114c50e85ece7a238b4591.html"
-  },
-  {
-    "countryCode": "ES",
-    "flagUrl": "https://flagcdn.com/w40/es.png",
-    "source": "El Mundo",
-    "title": "Noruega destituye en una decisión inédita al presidente del comité del Premio Nobel de la Paz y Trump se reivindica: \"Es un comité politizado, por eso no lo gané\"",
-    "summary": "Jorgen Watne Frydnes no será reelegido al final de su mandato. La decisión del Partido Laborista fue tomada pocos días antes de la ceremonia de Oslo, que este año otorga el premio a la jurista Navi Pi...",
-    "timeAgo": "En Guncel (API)",
-    "link": "https://www.elmundo.es/internacional/2026/12/03/6b1198e0e85ece55448b4595.html"
-  },
-  {
-    "countryCode": "ES",
-    "flagUrl": "https://flagcdn.com/w40/es.png",
-    "source": "El Mundo",
-    "title": "El Kremlin utiliza una falsa conversación de Macron y Burnham para amenazar a Europa por Kaliningrado",
-    "summary": "Peskov acusa a Francia y al Reino Unido de preparar una guerra nuclear a partir de un texto anónimo difundido en Medium&nbsp;Leer",
-    "timeAgo": "En Guncel (API)",
-    "link": "https://www.elmundo.es/internacional/2026/12/03/6b1170a4e9cf4aa9388b45c1.html"
-  },
-  {
-    "countryCode": "ES",
-    "flagUrl": "https://flagcdn.com/w40/es.png",
-    "source": "El Mundo",
-    "title": "Dos gemelas de 21 años, una condenada a muerte y otra a 25 años de cárcel por protestar en Irán",
-    "summary": "A medida que se acerca el aniversario de las protestas antigubernamentales, las organizaciones de derechos humanos temen que las autoridades redoblen la presión sobre los jóvenes que se encuentran en ...",
-    "timeAgo": "En Guncel (API)",
-    "link": "https://www.elmundo.es/internacional/2026/12/03/6b117d9321efa0b3388b4583.html"
-  },
-  {
-    "countryCode": "CN",
-    "flagUrl": "https://flagcdn.com/w40/cn.png",
-    "source": "South China Morning Post",
-    "title": "Hong Kong warns of absconders ‘using disaster to stir up chaos’",
-    "summary": "Hong Kong authorities have called for vigilance in defending national security, accusing some absconders of “using disaster to stir up chaos” and inciting the public.\nIn a statement on Thursday night,...",
-    "timeAgo": "En Guncel (API)",
-    "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376780/hong-kong-warns-absconders-using-disaster-stir-chaos"
   }
 ]
